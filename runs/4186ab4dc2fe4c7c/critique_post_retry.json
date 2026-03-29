@@ -1,0 +1,38 @@
+{
+  "approved": false,
+  "quality_score": 5,
+  "issues": [
+    {
+      "issue_id": "issue_001",
+      "severity": "high",
+      "message": "The research output provides only partial snippets without substantive details or actionable advice to fully address the important questions in the plan. Several key questions lack robust evidence and actionable content, leaving gaps in practical guidance.",
+      "question_id": null,
+      "evidence_id": null,
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_002",
+      "severity": "medium",
+      "message": "Most evidence sources have low confidence scores (~0.6) and provide only vague or incomplete claims, undermining the reliability and completeness of the output.",
+      "question_id": null,
+      "evidence_id": null,
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_003",
+      "severity": "medium",
+      "message": "Not all questions from the plan have been addressed with corresponding evidence, notably question 6 on challenges and overcoming them is missing from the evidence.",
+      "question_id": "q6",
+      "evidence_id": null,
+      "requires_reresearch": true
+    }
+  ],
+  "missing_topics": [
+    "Detailed and practical time management strategies specific to software engineers",
+    "Concrete integration methods for daily creative writing routines",
+    "Motivational techniques tailored for long-term novel writing projects",
+    "Comprehensive list of writing tools along with usage tips",
+    "Realistic goal-setting guidance focused on limited free time scenarios",
+    "Common challenges and solutions for busy professionals writing novels"
+  ]
+}

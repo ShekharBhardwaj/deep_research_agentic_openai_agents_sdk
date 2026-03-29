@@ -1,0 +1,77 @@
+{
+  "run_id": "c80e2da5d7294207",
+  "status": "failed",
+  "current_stage": "writing",
+  "prompt_preview": "How to right a sci fi novel, I'm a software engineer who's working on a scifi novel for past 1 year but haven't able to finish more than 3 chapters",
+  "recipient_email": "shekhar.nik@gmail.com",
+  "started_at": "2026-03-29T01:05:52.398172Z",
+  "finished_at": "2026-03-29T01:06:17.547373Z",
+  "stage_timings": [
+    {
+      "stage": "planning",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:05:52.399052Z",
+      "ended_at": "2026-03-29T01:05:58.901609Z",
+      "duration_ms": 6502
+    },
+    {
+      "stage": "researching",
+      "status": "completed",
+      "retries": 1,
+      "started_at": "2026-03-29T01:05:58.902025Z",
+      "ended_at": "2026-03-29T01:06:05.393708Z",
+      "duration_ms": 6491
+    },
+    {
+      "stage": "critiquing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:06:05.394879Z",
+      "ended_at": "2026-03-29T01:06:07.768264Z",
+      "duration_ms": 2373
+    },
+    {
+      "stage": "researching",
+      "status": "completed",
+      "retries": 1,
+      "started_at": "2026-03-29T01:06:07.769343Z",
+      "ended_at": "2026-03-29T01:06:13.658615Z",
+      "duration_ms": 5889
+    },
+    {
+      "stage": "critiquing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:06:13.658745Z",
+      "ended_at": "2026-03-29T01:06:17.303775Z",
+      "duration_ms": 3645
+    },
+    {
+      "stage": "writing",
+      "status": "failed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:06:17.305116Z",
+      "ended_at": "2026-03-29T01:06:17.547017Z",
+      "duration_ms": 241
+    }
+  ],
+  "metrics": {
+    "total_sources": 0,
+    "total_evidence_items": 0,
+    "quality_score": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "last_error": {
+    "code": "writer_error",
+    "stage": "writing",
+    "message": "1 validation error for ReportSectionDraft\nheading\n  String should have at most 120 characters [type=string_too_long, input_value='What resources and tools... skills and motivation?', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/string_too_long",
+    "retryable": false,
+    "details": {
+      "exception_type": "ValidationError"
+    },
+    "created_at": "2026-03-29T01:06:17.547302Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "plan_id": "plan_001",
+  "topic": "How to Write a Sci-Fi Novel as a Software Engineer",
+  "questions": [
+    {
+      "question_id": "Q1",
+      "question": "What are the essential elements and structure of a successful science fiction novel?",
+      "priority": 5,
+      "rationale": "Understanding the fundamental components and narrative structure is crucial to effectively crafting and completing the novel."
+    },
+    {
+      "question_id": "Q2",
+      "question": "What techniques can software engineers leverage from their technical background to enhance sci-fi storytelling?",
+      "priority": 4,
+      "rationale": "Leveraging the author's existing expertise can make the novel more authentic and engaging while aligning with personal strengths."
+    },
+    {
+      "question_id": "Q3",
+      "question": "What common challenges do new novelists face that might cause difficulty in progressing beyond initial chapters?",
+      "priority": 5,
+      "rationale": "Identifying obstacles such as writer's block, planning issues, or pacing problems can inform strategies to overcome stagnation."
+    },
+    {
+      "question_id": "Q4",
+      "question": "What are effective methods and routines to maintain consistent writing progress and complete a novel?",
+      "priority": 5,
+      "rationale": "Developing productive habits and time management strategies will directly help in finishing the novel."
+    },
+    {
+      "question_id": "Q5",
+      "question": "How can detailed world-building be balanced with plot development to maintain narrative momentum in sci-fi writing?",
+      "priority": 4,
+      "rationale": "Balancing technical detail with storytelling keeps readers engaged and prevents getting stuck on background details."
+    },
+    {
+      "question_id": "Q6",
+      "question": "What resources and tools (software, communities, guides) are recommended for aspiring sci-fi authors to improve writing skills and motivation?",
+      "priority": 3,
+      "rationale": "Utilizing supportive tools and networks can enhance skills, provide feedback, and help maintain motivation."
+    }
+  ],
+  "success_criteria": [
+    "Clear understanding of sci-fi novel elements and structure",
+    "Identification of strategies to leverage engineering background in writing",
+    "Recognition of common obstacles preventing progress beyond early chapters",
+    "Established actionable writing routines to support consistent progress",
+    "Balanced approach to world-building and plot that sustains narrative flow",
+    "Compilation of useful resources and tools for writing and motivation"
+  ],
+  "created_at": "2024-06-06T12:00:00Z"
+}

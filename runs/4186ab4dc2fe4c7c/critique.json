@@ -1,0 +1,53 @@
+{
+  "approved": false,
+  "quality_score": 5,
+  "issues": [
+    {
+      "issue_id": "issue_001",
+      "severity": "medium",
+      "message": "The research output provides some relevant sources and partial answers but lacks detailed, specific, and clearly actionable information for each high priority question, especially regarding integration into daily routine, motivational techniques tailored for novel writing, and detailed tools recommendations.",
+      "question_id": "q2",
+      "evidence_id": "ev_q2_2",
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_002",
+      "severity": "medium",
+      "message": "Motivational techniques claim is too vague and not clearly related to maintaining progress on an unfinished sci-fi novel specifically for busy software engineers.",
+      "question_id": "q3",
+      "evidence_id": "ev_q3_3",
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_003",
+      "severity": "medium",
+      "message": "Tools recommendation evidence is incomplete and lacks concrete examples or guidance for busy writers.",
+      "question_id": "q4",
+      "evidence_id": "ev_q4_4",
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_004",
+      "severity": "medium",
+      "message": "Goal setting advice is too general and not specifically tailored to novel writing under limited free time conditions.",
+      "question_id": "q5",
+      "evidence_id": "ev_q5_5",
+      "requires_reresearch": true
+    },
+    {
+      "issue_id": "issue_005",
+      "severity": "high",
+      "message": "No evidence addressing common challenges busy professionals face when writing novels and how to overcome them, an important part of the success criteria.",
+      "question_id": "q6",
+      "evidence_id": null,
+      "requires_reresearch": true
+    }
+  ],
+  "missing_topics": [
+    "Detailed integration methods of writing into daily routine specifically for software engineers",
+    "Clear motivational techniques tailored for long-term novel writing progress",
+    "Specific and practical recommendations for writing tools and software",
+    "Realistic goal setting advice for novel completion with limited free time",
+    "Common challenges faced by busy professional novel writers and strategies to address them"
+  ]
+}

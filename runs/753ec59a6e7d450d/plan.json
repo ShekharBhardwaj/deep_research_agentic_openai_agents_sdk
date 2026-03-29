@@ -1,0 +1,51 @@
+{
+  "plan_id": "plan-001",
+  "topic": "Writing a Sci-Fi Novel for a Software Engineer",
+  "questions": [
+    {
+      "question_id": "q1",
+      "question": "What are the essential elements of a compelling sci-fi novel?",
+      "priority": 5,
+      "rationale": "Understanding the core components of sci-fi will help structure the novel effectively."
+    },
+    {
+      "question_id": "q2",
+      "question": "How can software engineering experience be leveraged to create realistic and original sci-fi concepts?",
+      "priority": 4,
+      "rationale": "Utilizing personal expertise can add authenticity and uniqueness to the narrative."
+    },
+    {
+      "question_id": "q3",
+      "question": "What common challenges do novice authors face when trying to complete a novel, and how can they be overcome?",
+      "priority": 5,
+      "rationale": "Identifying typical obstacles provides practical strategies to advance beyond early chapters."
+    },
+    {
+      "question_id": "q4",
+      "question": "What are effective time management and writing habits for authors to maintain consistent progress?",
+      "priority": 4,
+      "rationale": "Regular writing routines help improve productivity and ensure steady development."
+    },
+    {
+      "question_id": "q5",
+      "question": "How to develop a detailed outline and plan for a sci-fi novel to guide the writing process?",
+      "priority": 5,
+      "rationale": "A roadmap reduces overwhelm and provides clarity in story progression."
+    },
+    {
+      "question_id": "q6",
+      "question": "What techniques help sustain creativity and motivation during long-term writing projects?",
+      "priority": 3,
+      "rationale": "Maintaining enthusiasm is key to finishing the novel."
+    }
+  ],
+  "success_criteria": [
+    "Clear understanding of sci-fi novel structure and elements.",
+    "Identification of ways to incorporate software engineering knowledge into the story.",
+    "A list of practical solutions to common writer obstacles.",
+    "Development of a personalized writing schedule and habits.",
+    "Creation of a comprehensive novel outline.",
+    "Strategies to maintain creativity and motivation over time."
+  ],
+  "created_at": "2024-06-14T22:53:00Z"
+}

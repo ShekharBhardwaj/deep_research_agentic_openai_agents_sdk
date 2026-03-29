@@ -1,0 +1,57 @@
+{
+  "searched_queries": [
+    "Balancing novel completion and busy software engineering work What are effective time management strategies for busy professionals to allocate time for writing a novel?",
+    "Balancing novel completion and busy software engineering work How can software engineers specifically integrate creative writing into their daily routine despite demanding schedules?",
+    "Balancing novel completion and busy software engineering work What motivational techniques help maintain progress on an unfinished sci-fi novel alongside a busy career?",
+    "Balancing novel completion and busy software engineering work What tools or software can aid in efficient writing and organization for busy writers?",
+    "Balancing novel completion and busy software engineering work How can one set realistic goals and milestones for finishing a novel given limited free time?"
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_q1_1",
+      "question_id": "q1",
+      "claim": "Includes 30+ templates. Plan your novel",
+      "source_url": "https://duckduckgo.com/y.js?ad_domain=plottr.com&ad_provider=bingv7aa&ad_type=txad&click_metadata=5TfdMGBRxrzIzVh422aE-cD09RGaIbN3GgX87FQPxvEhcl6iEv77IgTP3rYQUoMdOVoAf_VYE-KO0uJma2wKBti3xTxCcXYWr-6jXj_vrlLvNipTZ2zZkSGg3AvrArQMQIRDg5DK7dnsh1PkWSKcDAxPs9meqihpAoWQUuYi_ng.fXAjUBC3vn4vmSFTKzfpWw&rut=5ea93110ba8888b69c7620fe342afba0b0f6fbb47f62b9355d8faf5138fdb278&u3=https://www.bing.com/aclick?ld=e8loCuq2HMxL5PiLDrWRfqczVUCUwXkaa6yT5yATw0vusC-Fi3qooXmxsFE1_kGy7OSutXtUPwj7QGymSo725LdAaB_7_o6iKuvVDXYjVWrPJbd8z2ANZJaJJpxlGeixe_uhvnE70nurygRfQlgxCoS8_bwaM9ONa0yyd9ocLXB_0Dt3CJgA1h3BZlyMmBgty544Bqrjc7gLrZxhF2hSCxYWymSzI&u=aHR0cHMlM2ElMmYlMmZwbG90dHIuY29tJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkNDg3NDE2NTI4JTI2dXRtX2NvbnRlbnQlM2QxMjI1OTU2ODAxNTEzMTY5JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkNDg3NDE2NTI4JTI2dXRtX3Rlcm0lM2Rib29rJTI1MjB3cml0aW5nJTI1MjBzb2Z0d2FyZSUyNm1zY2xraWQlM2RhMmRhZTNiNjI3YTExMTMxMjNhMzhhN2VhNDZhMDE5OQ&rlid=a2dae3b627a1113123a38a7ea46a0199&vqd=4-141951683209278168730683089923922466714&iurl={1}IG=9FC27FE930324FB8A65A49EBEAB9B803&CID=14E5C819FA6D6EFD0129DF32FBE66FA1&ID=DevEx,5039.1",
+      "source_title": "Best Writing Software - Plan Your Novel Visually",
+      "snippet": "Includes 30+ templates. Plan your novel",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q2_2",
+      "question_id": "q2",
+      "claim": "Learn practical time management strategies to balance writing",
+      "source_url": "https://authorspathway.com/mental-aspects-of-writing/focus-and-concentration/balancing-writing-with-a-busy-schedule-effective-time-management-techniques/",
+      "source_title": "Balancing Writing with a Busy Schedule: Effective Time Management ...",
+      "snippet": "Learn practical time management strategies to balance writing",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q3_3",
+      "question_id": "q3",
+      "claim": "For engineering",
+      "source_url": "https://onehorizon.ai/blog/engineering-motivation",
+      "source_title": "How to Maximize Engineer Motivation: Science-Backed Strategies for ...",
+      "snippet": "For engineering",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q4_4",
+      "question_id": "q4",
+      "claim": "Discover the best novel",
+      "source_url": "https://www.shyeditor.com/blog/post/novel-writing-software",
+      "source_title": "12 Best Novel Writing Software Tools for Authors in 2026",
+      "snippet": "Discover the best novel",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q5_5",
+      "question_id": "q5",
+      "claim": "In this article, we will share some tips on how",
+      "source_url": "https://www.linkedin.com/advice/0/how-can-you-set-realistic-workload-expectations-m1wdf",
+      "source_title": "How to Set Realistic Workload Expectations as a Software Engineer",
+      "snippet": "In this article, we will share some tips on how",
+      "confidence": 0.6
+    }
+  ],
+  "unique_source_count": 5
+}

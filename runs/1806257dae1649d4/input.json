@@ -1,0 +1,9 @@
+{
+  "prompt": "AI agents impact on software testing",
+  "recipient_email": "test@example.com",
+  "depth": "standard",
+  "max_sources": 5,
+  "report_style": "summary",
+  "language": "en",
+  "send_email": true
+}

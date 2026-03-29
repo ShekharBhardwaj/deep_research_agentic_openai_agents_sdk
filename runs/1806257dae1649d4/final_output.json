@@ -1,0 +1,97 @@
+{
+  "run_id": "1806257dae1649d4",
+  "status": "completed",
+  "findings": [
+    {
+      "question_id": "q1",
+      "question": "What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "short_answer": "Network search unavailable for query: AI agents impact on software testing What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "confidence": "medium",
+      "evidence_ids": [
+        "ev_q1_1"
+      ]
+    },
+    {
+      "question_id": "q2",
+      "question": "What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+      "short_answer": "Network search unavailable for query: AI agents impact on software testing What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+      "confidence": "medium",
+      "evidence_ids": [
+        "ev_q2_2"
+      ]
+    },
+    {
+      "question_id": "q3",
+      "question": "What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+      "short_answer": "Network search unavailable for query: AI agents impact on software testing What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+      "confidence": "medium",
+      "evidence_ids": [
+        "ev_q3_3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "src_1",
+      "url": "https://duckduckgo.com/",
+      "title": "Search unavailable",
+      "domain": "duckduckgo.com",
+      "snippet": "Network search unavailable for query: AI agents impact on software testing What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "published_at": null
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_q1_1",
+      "question_id": "q1",
+      "claim": "Network search unavailable for query: AI agents impact on software testing What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "Search unavailable",
+      "snippet": "Network search unavailable for query: AI agents impact on software testing What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q2_2",
+      "question_id": "q2",
+      "claim": "Network search unavailable for query: AI agents impact on software testing What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "Search unavailable",
+      "snippet": "Network search unavailable for query: AI agents impact on software testing What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q3_3",
+      "question_id": "q3",
+      "claim": "Network search unavailable for query: AI agents impact on software testing What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "Search unavailable",
+      "snippet": "Network search unavailable for query: AI agents impact on software testing What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+      "confidence": 0.6
+    }
+  ],
+  "report": {
+    "title": "Research Report: AI agents impact on software testing",
+    "executive_summary": "This report summarizes researched findings, evidence, and risks for the requested topic. Findings are based on collected web sources and include explicit limitations.",
+    "sections": [
+      {
+        "heading": "What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+        "content_markdown": "- Network search unavailable for query: AI agents impact on software testing What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing"
+      },
+      {
+        "heading": "What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+        "content_markdown": "- Network search unavailable for query: AI agents impact on software testing What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing"
+      },
+      {
+        "heading": "What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+        "content_markdown": "- Network search unavailable for query: AI agents impact on software testing What practical recommendations can be made for the user? Topic: AI agents impact on software testing"
+      }
+    ],
+    "bibliography_source_ids": [
+      "src_1"
+    ],
+    "confidence_notes": [],
+    "generated_at": "2026-03-29T00:55:01.859085Z"
+  },
+  "email": null,
+  "warnings": []
+}

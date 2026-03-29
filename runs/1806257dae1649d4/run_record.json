@@ -1,0 +1,52 @@
+{
+  "run_id": "1806257dae1649d4",
+  "status": "completed",
+  "current_stage": "writing",
+  "prompt_preview": "AI agents impact on software testing",
+  "recipient_email": "test@example.com",
+  "started_at": "2026-03-29T00:55:01.818439Z",
+  "finished_at": "2026-03-29T00:55:01.859129Z",
+  "stage_timings": [
+    {
+      "stage": "planning",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T00:55:01.818994Z",
+      "ended_at": "2026-03-29T00:55:01.819142Z",
+      "duration_ms": 0
+    },
+    {
+      "stage": "researching",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T00:55:01.819264Z",
+      "ended_at": "2026-03-29T00:55:01.858431Z",
+      "duration_ms": 39
+    },
+    {
+      "stage": "critiquing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T00:55:01.858754Z",
+      "ended_at": "2026-03-29T00:55:01.858776Z",
+      "duration_ms": 0
+    },
+    {
+      "stage": "writing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T00:55:01.858913Z",
+      "ended_at": "2026-03-29T00:55:01.858948Z",
+      "duration_ms": 0
+    }
+  ],
+  "metrics": {
+    "total_sources": 1,
+    "total_evidence_items": 3,
+    "quality_score": 100,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "last_error": null
+}

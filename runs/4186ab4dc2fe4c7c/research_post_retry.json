@@ -1,0 +1,57 @@
+{
+  "searched_queries": [
+    "Balancing novel completion and busy software engineering work What are effective time management strategies for busy professionals to allocate time for writing a novel?",
+    "Balancing novel completion and busy software engineering work How can software engineers specifically integrate creative writing into their daily routine despite demanding schedules?",
+    "Balancing novel completion and busy software engineering work What motivational techniques help maintain progress on an unfinished sci-fi novel alongside a busy career?",
+    "Balancing novel completion and busy software engineering work What tools or software can aid in efficient writing and organization for busy writers?",
+    "Balancing novel completion and busy software engineering work How can one set realistic goals and milestones for finishing a novel given limited free time?"
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_q1_1",
+      "question_id": "q1",
+      "claim": "Learn practical time",
+      "source_url": "https://authorspathway.com/mental-aspects-of-writing/focus-and-concentration/balancing-writing-with-a-busy-schedule-effective-time-management-techniques/",
+      "source_title": "Balancing Writing with a Busy Schedule: Effective Time Management ...",
+      "snippet": "Learn practical time",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q2_2",
+      "question_id": "q2",
+      "claim": "Learn practical time management strategies to balance writing",
+      "source_url": "https://authorspathway.com/mental-aspects-of-writing/focus-and-concentration/balancing-writing-with-a-busy-schedule-effective-time-management-techniques/",
+      "source_title": "Balancing Writing with a Busy Schedule: Effective Time Management ...",
+      "snippet": "Learn practical time management strategies to balance writing",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q3_3",
+      "question_id": "q3",
+      "claim": "For engineering",
+      "source_url": "https://onehorizon.ai/blog/engineering-motivation",
+      "source_title": "How to Maximize Engineer Motivation: Science-Backed Strategies for ...",
+      "snippet": "For engineering",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q4_4",
+      "question_id": "q4",
+      "claim": "Discover the best novel",
+      "source_url": "https://www.shyeditor.com/blog/post/novel-writing-software",
+      "source_title": "12 Best Novel Writing Software Tools for Authors in 2026",
+      "snippet": "Discover the best novel",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q5_5",
+      "question_id": "q5",
+      "claim": "In this article, we will share some tips on how",
+      "source_url": "https://www.linkedin.com/advice/0/how-can-you-set-realistic-workload-expectations-m1wdf",
+      "source_title": "How to Set Realistic Workload Expectations as a Software Engineer",
+      "snippet": "In this article, we will share some tips on how",
+      "confidence": 0.6
+    }
+  ],
+  "unique_source_count": 4
+}

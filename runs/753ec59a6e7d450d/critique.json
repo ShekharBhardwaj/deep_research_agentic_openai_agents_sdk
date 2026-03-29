@@ -1,0 +1,22 @@
+{
+  "approved": false,
+  "quality_score": 1,
+  "issues": [
+    {
+      "issue_id": "issue-001",
+      "severity": "critical",
+      "message": "The research output contains no substantive evidence or relevant sources addressing any of the plan's questions. All queries returned no parsable results, indicating a failure to gather meaningful information.",
+      "question_id": null,
+      "evidence_id": null,
+      "requires_reresearch": true
+    }
+  ],
+  "missing_topics": [
+    "Essential elements of a compelling sci-fi novel",
+    "Leveraging software engineering experience to create original sci-fi concepts",
+    "Common challenges faced by novice authors and solutions",
+    "Effective time management and writing habits for authors",
+    "Developing a detailed outline and plan for a sci-fi novel",
+    "Techniques to sustain creativity and motivation during long-term writing"
+  ]
+}

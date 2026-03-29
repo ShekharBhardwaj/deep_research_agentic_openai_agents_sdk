@@ -1,0 +1,9 @@
+{
+  "prompt": "How to right a sci fi novel, I'm a software engineer who's working on a scifi novel for past 1 year but haven't able to finish more than 3 chapters",
+  "recipient_email": "shekhar.nik@gmail.com",
+  "depth": "deep",
+  "max_sources": 5,
+  "report_style": "detailed",
+  "language": "en",
+  "send_email": true
+}

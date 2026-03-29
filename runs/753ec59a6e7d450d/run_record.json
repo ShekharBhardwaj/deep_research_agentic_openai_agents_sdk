@@ -1,0 +1,68 @@
+{
+  "run_id": "753ec59a6e7d450d",
+  "status": "completed",
+  "current_stage": "writing",
+  "prompt_preview": "How to right a sci fi novel, I'm a software engineer who's working on a scifi novel for past 1 year but haven't able to finish more than 3 chapters",
+  "recipient_email": "shekhar.nik@gmail.com",
+  "started_at": "2026-03-29T01:08:55.123718Z",
+  "finished_at": "2026-03-29T01:09:16.396926Z",
+  "stage_timings": [
+    {
+      "stage": "planning",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:08:55.124482Z",
+      "ended_at": "2026-03-29T01:08:59.964959Z",
+      "duration_ms": 4840
+    },
+    {
+      "stage": "researching",
+      "status": "completed",
+      "retries": 1,
+      "started_at": "2026-03-29T01:08:59.965388Z",
+      "ended_at": "2026-03-29T01:09:06.187097Z",
+      "duration_ms": 6221
+    },
+    {
+      "stage": "critiquing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:09:06.187563Z",
+      "ended_at": "2026-03-29T01:09:08.312446Z",
+      "duration_ms": 2124
+    },
+    {
+      "stage": "researching",
+      "status": "completed",
+      "retries": 1,
+      "started_at": "2026-03-29T01:09:08.313596Z",
+      "ended_at": "2026-03-29T01:09:14.080251Z",
+      "duration_ms": 5766
+    },
+    {
+      "stage": "critiquing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:09:14.080274Z",
+      "ended_at": "2026-03-29T01:09:16.150388Z",
+      "duration_ms": 2070
+    },
+    {
+      "stage": "writing",
+      "status": "completed",
+      "retries": 0,
+      "started_at": "2026-03-29T01:09:16.151311Z",
+      "ended_at": "2026-03-29T01:09:16.396182Z",
+      "duration_ms": 244
+    }
+  ],
+  "metrics": {
+    "total_sources": 1,
+    "total_evidence_items": 5,
+    "quality_score": 2,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "last_error": null
+}

@@ -1,0 +1,22 @@
+{
+  "approved": false,
+  "quality_score": 2,
+  "issues": [
+    {
+      "issue_id": "ISSUE_001",
+      "severity": "critical",
+      "message": "No parsable or substantive research results were found addressing any key questions in the plan; thus, the output lacks any real insights or actionable advice.",
+      "question_id": null,
+      "evidence_id": null,
+      "requires_reresearch": true
+    }
+  ],
+  "missing_topics": [
+    "Essential elements and structure of a successful sci-fi novel",
+    "Techniques for software engineers to enhance sci-fi storytelling",
+    "Common challenges preventing progress beyond early chapters",
+    "Effective writing methods and routines for consistent progress",
+    "Balancing detailed world-building with plot development",
+    "Recommended resources and tools for aspiring sci-fi authors"
+  ]
+}

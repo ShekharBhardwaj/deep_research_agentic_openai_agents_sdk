@@ -1,0 +1,22 @@
+{
+  "approved": false,
+  "quality_score": 2,
+  "issues": [
+    {
+      "issue_id": "issue_001",
+      "severity": "critical",
+      "message": "No relevant or substantial research evidence found for any of the key questions in the plan. All queries returned no parsable results, resulting in lack of content to address the success criteria.",
+      "question_id": null,
+      "evidence_id": null,
+      "requires_reresearch": true
+    }
+  ],
+  "missing_topics": [
+    "Essential elements and structure of a successful sci-fi novel",
+    "Techniques leveraging software engineering background for storytelling",
+    "Common challenges for new novelists causing stagnation after initial chapters",
+    "Effective writing methods and routines for consistent progress and completion",
+    "Balancing world-building with plot to maintain narrative momentum",
+    "Recommended resources and tools for sci-fi writing and motivation"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "How to write a scifi novel and get netflix to make a season of it?",
+  "recipient_email": "shekhar.nik@gmail.com",
+  "depth": "deep",
+  "max_sources": 5,
+  "report_style": "summary",
+  "language": "en",
+  "send_email": true
+}

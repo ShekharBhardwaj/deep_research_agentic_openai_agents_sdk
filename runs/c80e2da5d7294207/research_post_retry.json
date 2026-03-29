@@ -1,0 +1,57 @@
+{
+  "searched_queries": [
+    "How to Write a Sci-Fi Novel as a Software Engineer What are the essential elements and structure of a successful science fiction novel?",
+    "How to Write a Sci-Fi Novel as a Software Engineer What techniques can software engineers leverage from their technical background to enhance sci-fi storytelling?",
+    "How to Write a Sci-Fi Novel as a Software Engineer What common challenges do new novelists face that might cause difficulty in progressing beyond initial chapters?",
+    "How to Write a Sci-Fi Novel as a Software Engineer What are effective methods and routines to maintain consistent writing progress and complete a novel?",
+    "How to Write a Sci-Fi Novel as a Software Engineer How can detailed world-building be balanced with plot development to maintain narrative momentum in sci-fi writing?"
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_Q1_1",
+      "question_id": "Q1",
+      "claim": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What are the essential elements and structure of a successful science fiction novel?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What are the essential elements and structure of a successful science fiction novel?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_Q2_2",
+      "question_id": "Q2",
+      "claim": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What techniques can software engineers leverage from their technical background to enhance sci-fi storytelling?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What techniques can software engineers leverage from their technical background to enhance sci-fi storytelling?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_Q3_3",
+      "question_id": "Q3",
+      "claim": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What common challenges do new novelists face that might cause difficulty in progressing beyond initial chapters?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What common challenges do new novelists face that might cause difficulty in progressing beyond initial chapters?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_Q4_4",
+      "question_id": "Q4",
+      "claim": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What are effective methods and routines to maintain consistent writing progress and complete a novel?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer What are effective methods and routines to maintain consistent writing progress and complete a novel?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_Q5_5",
+      "question_id": "Q5",
+      "claim": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer How can detailed world-building be balanced with plot development to maintain narrative momentum in sci-fi writing?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: How to Write a Sci-Fi Novel as a Software Engineer How can detailed world-building be balanced with plot development to maintain narrative momentum in sci-fi writing?",
+      "confidence": 0.6
+    }
+  ],
+  "unique_source_count": 1
+}

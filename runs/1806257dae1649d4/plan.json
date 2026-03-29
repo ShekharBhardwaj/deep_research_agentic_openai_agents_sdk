@@ -1,0 +1,30 @@
+{
+  "plan_id": "plan_20260329005501",
+  "topic": "AI agents impact on software testing",
+  "questions": [
+    {
+      "question_id": "q1",
+      "question": "What are the key facts and latest developments about this topic? Topic: AI agents impact on software testing",
+      "priority": 5,
+      "rationale": "Fallback planning question."
+    },
+    {
+      "question_id": "q2",
+      "question": "What are the main risks, limitations, or controversies? Topic: AI agents impact on software testing",
+      "priority": 4,
+      "rationale": "Fallback planning question."
+    },
+    {
+      "question_id": "q3",
+      "question": "What practical recommendations can be made for the user? Topic: AI agents impact on software testing",
+      "priority": 3,
+      "rationale": "Fallback planning question."
+    }
+  ],
+  "success_criteria": [
+    "Collect at least 3 independent sources.",
+    "Provide evidence-backed findings.",
+    "Clearly state uncertainties and limitations."
+  ],
+  "created_at": "2026-03-29T00:55:01.819125Z"
+}

@@ -1,0 +1,57 @@
+{
+  "searched_queries": [
+    "Writing a Sci-Fi Novel for a Software Engineer What are the essential elements of a compelling sci-fi novel?",
+    "Writing a Sci-Fi Novel for a Software Engineer How can software engineering experience be leveraged to create realistic and original sci-fi concepts?",
+    "Writing a Sci-Fi Novel for a Software Engineer What common challenges do novice authors face when trying to complete a novel, and how can they be overcome?",
+    "Writing a Sci-Fi Novel for a Software Engineer What are effective time management and writing habits for authors to maintain consistent progress?",
+    "Writing a Sci-Fi Novel for a Software Engineer How to develop a detailed outline and plan for a sci-fi novel to guide the writing process?"
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_q1_1",
+      "question_id": "q1",
+      "claim": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What are the essential elements of a compelling sci-fi novel?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What are the essential elements of a compelling sci-fi novel?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q2_2",
+      "question_id": "q2",
+      "claim": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer How can software engineering experience be leveraged to create realistic and original sci-fi concepts?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer How can software engineering experience be leveraged to create realistic and original sci-fi concepts?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q3_3",
+      "question_id": "q3",
+      "claim": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What common challenges do novice authors face when trying to complete a novel, and how can they be overcome?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What common challenges do novice authors face when trying to complete a novel, and how can they be overcome?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q4_4",
+      "question_id": "q4",
+      "claim": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What are effective time management and writing habits for authors to maintain consistent progress?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer What are effective time management and writing habits for authors to maintain consistent progress?",
+      "confidence": 0.6
+    },
+    {
+      "evidence_id": "ev_q5_5",
+      "question_id": "q5",
+      "claim": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer How to develop a detailed outline and plan for a sci-fi novel to guide the writing process?",
+      "source_url": "https://duckduckgo.com/",
+      "source_title": "No search results returned",
+      "snippet": "No parsable results for query: Writing a Sci-Fi Novel for a Software Engineer How to develop a detailed outline and plan for a sci-fi novel to guide the writing process?",
+      "confidence": 0.6
+    }
+  ],
+  "unique_source_count": 1
+}
